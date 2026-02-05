@@ -1,0 +1,8 @@
+# Ignore the compiled executable
+server
+
+# Ignore object files
+*.o
+
+# Ignore OS junk files
+.DS_Store
