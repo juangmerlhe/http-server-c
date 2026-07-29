@@ -1,6 +1,6 @@
 # C HTTP Server
 
-A multithreaded HTTP server written from scratch in C using Unix system calls.
+A concurrent HTTP server written from scratch in C using Unix system calls.
 
 ## Features
 * **Zero-Copy I/O:** Uses `sendfile()` to transfer data directly from disk to socket.
